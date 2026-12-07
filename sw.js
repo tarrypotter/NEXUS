@@ -1,5 +1,5 @@
 /* NEXUS service worker — local data stays local, shell is cached offline */
-const CACHE = 'nexus-v4';
+const CACHE = 'nexus-v5';
 const ASSETS = [
   './',
   './index.html',
